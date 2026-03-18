@@ -71,3 +71,4 @@ print("Hello, World")
 
 # 2주차 시작
 >>>>>>> new
+git
