@@ -72,3 +72,4 @@ print("Hello, World")
 # 2주차 시작
 >>>>>>> new
 git
+ # 3주차 시작git commit -m "3주차"
